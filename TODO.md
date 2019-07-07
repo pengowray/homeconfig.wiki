@@ -12,3 +12,4 @@
 * auto-create config.json.example
 * optional `.appname` folder
 * clean up app name taken from assembly
+* Have HomeConfig implement `IConfigurationRoot` and `IConfiguration`, including `Reload()`
