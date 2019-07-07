@@ -13,3 +13,4 @@
 * optional `.appname` folder
 * clean up app name taken from assembly
 * Have HomeConfig implement `IConfigurationRoot` and `IConfiguration`, including `Reload()`
+* separate Builder and Configuration (but still allow HomeConfig to be instantiated with defaults/automatic builder)
