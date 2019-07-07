@@ -10,3 +10,5 @@
 * password replacements with MS API
 * API to save settings, not just read
 * auto-create config.json.example
+* optional `.appname` folder
+* clean up app name taken from assembly
